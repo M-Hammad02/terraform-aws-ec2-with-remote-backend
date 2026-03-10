@@ -1,0 +1,16 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+
+# Terraform local directories
+.terraform/
+.terraform.lock.hcl
+
+# AWS keys and sensitive files
+*.pem
+*.key
+
+# OS / Editor files
+*.swp
+.DS_Store
+
